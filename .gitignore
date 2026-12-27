@@ -1,0 +1,22 @@
+# Local planning notes and temporary browser captures
+/docs/superpowers/
+/tests/captures/*
+!/tests/captures/configured.png
+!/tests/captures/mobile.png
+!/tests/captures/compare-mobile.png
+!/tests/captures/transition.png
+
+# Local environments and editor state
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

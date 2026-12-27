@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+# Preserve the bytes of the tested, self-contained build and its generated inputs.
+/index.html -text linguist-generated=true
+/src/data.js -text linguist-generated=true
+/src/weights.js -text linguist-generated=true

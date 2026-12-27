@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0c0f19">
+  <link rel="icon" href="@FAVICON@">
+  <title>史密奇九级解锁器 · 金铲铲之战 S19</title>
+  <style>/*STYLE*/</style>
+</head>
+<body>
+  <header class="app-head">
+    <div class="wrap bar">
+      <div class="brand"><!--LOGO--><h1>史密奇<span>九级解锁器</span></h1><span class="season">S19 <i></i> 棱彩音乐盛典</span></div>
+      <div class="top-actions">
+        <button type="button" class="btn plain" data-action="help"><i data-ico="help"></i><span>使用说明</span></button>
+        <span class="divider"></span>
+        <button type="button" class="btn plain" data-action="reset"><i data-ico="reset"></i><span>重置本局</span></button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap workspace">
+    <aside class="sidebar" aria-label="本局设置">
+      <section id="pool" class="panel"></section>
+      <div id="selection"></div>
+      <div id="picker-shade" data-action="close-picker" hidden></div>
+      <section id="picker" class="panel" aria-label="选择弈子">
+        <div class="section-title">
+          <h2><i data-ico="grid"></i>弈子池<span id="shown" class="muted"></span></h2>
+          <div class="line">
+            <button class="subtle" data-mode="info"><i data-ico="book"></i>图鉴</button>
+            <button class="btn plain mobile-only" data-action="close-picker" aria-label="完成选择">完成<i data-ico="check"></i></button>
+          </div>
+        </div>
+        <div class="modes" id="modes"></div>
+        <label class="search">
+          <i data-ico="search"></i>
+          <input type="search" id="search" autocomplete="off" spellcheck="false" placeholder="搜索弈子、羁绊或拼音" aria-label="搜索弈子、羁绊或拼音">
+          <span class="keyhint">/</span>
+        </label>
+        <div id="costs" class="costs"></div>
+        <div id="grid" tabindex="0" aria-label="弈子列表"></div>
+        <div id="picker-foot"></div>
+      </section>
+    </aside>
+    <section id="result" aria-label="阵容推荐" aria-busy="true">
+      <div class="loading panel"><div class="spinner"></div>正在计算九级阵容…</div>
+    </section>
+  </main>
+  <footer class="wrap page-foot"><span>金铲铲之战 · S19 棱彩音乐盛典 <b>19.2d</b></span><button class="subtle" data-action="sources">资料与计算说明<i data-ico="arrow"></i></button></footer>
+  <dialog id="dialog" aria-labelledby="modal-title"></dialog>
+  <div id="notice" role="status"></div>
+  <div class="sr-only" id="live" aria-live="polite"></div>
+  <noscript>请启用 JavaScript 运行离线解锁器。</noscript>
+  <script>/*SCRIPT*/</script>
+</body>
+</html>

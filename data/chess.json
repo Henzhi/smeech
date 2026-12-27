@@ -1,0 +1,948 @@
+{
+  "version": "16.24",
+  "season": "2026.S19",
+  "modeId": "1",
+  "time": "2026-12-23 17:48:24",
+  "data": [
+    {
+      "name": "da_19_ahri.png",
+      "displayName": "阿狸",
+      "races": "K/DA",
+      "jobs": "编舞师",
+      "price": "4",
+      "chessRole": "魔法术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_19_Ahri"
+    },
+    {
+      "name": "da_akalikda19.png",
+      "displayName": "阿卡丽",
+      "races": "K/DA",
+      "jobs": "",
+      "price": "5",
+      "chessRole": "物理刺客",
+      "attackRange": "1",
+      "hero_EN_name": "DA_AkaliKDA19"
+    },
+    {
+      "name": "da_akali_truedamage19.png",
+      "displayName": "阿卡丽（真实伤害）",
+      "races": "真实伤害,说唱女王",
+      "jobs": "",
+      "price": "5",
+      "chessRole": "魔法战士",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Akali_TrueDamage19"
+    },
+    {
+      "name": "da_alistar19.png",
+      "displayName": "阿利斯塔",
+      "races": "乡村音乐",
+      "jobs": "",
+      "price": "4",
+      "chessRole": "魔法坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Alistar19"
+    },
+    {
+      "name": "da_alune19.png",
+      "displayName": "拉露恩",
+      "races": "心之钢",
+      "jobs": "经纪人,天才",
+      "price": "4",
+      "chessRole": "魔法术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Alune19"
+    },
+    {
+      "name": "da_amumu19.png",
+      "displayName": "阿木木",
+      "races": "EMO",
+      "jobs": "",
+      "price": "3",
+      "chessRole": "魔法坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Amumu19"
+    },
+    {
+      "name": "da_annie19.png",
+      "displayName": "安妮",
+      "races": "离子火花",
+      "jobs": "法师,主宰",
+      "price": "2",
+      "chessRole": "魔法坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Annie19"
+    },
+    {
+      "name": "da_aphelios19.png",
+      "displayName": "厄斐琉斯",
+      "races": "心之钢",
+      "jobs": "",
+      "price": "5",
+      "chessRole": "物理射手",
+      "attackRange": "5",
+      "hero_EN_name": "DA_Aphelios19"
+    },
+    {
+      "name": "da_ashe19.png",
+      "displayName": "艾希",
+      "races": "海之歌",
+      "jobs": "迅击鼓手",
+      "price": "2",
+      "chessRole": "物理射手",
+      "attackRange": "5",
+      "hero_EN_name": "DA_Ashe19"
+    },
+    {
+      "name": "da_aurora19.png",
+      "displayName": "阿萝拉",
+      "races": "离子火花",
+      "jobs": "非主流",
+      "price": "4",
+      "chessRole": "魔法术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Aurora19"
+    },
+    {
+      "name": "da_bard19.png",
+      "displayName": "巴德",
+      "races": "爵士乐",
+      "jobs": "迅击鼓手",
+      "price": "3",
+      "chessRole": "魔法射手",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Bard19"
+    },
+    {
+      "name": "da_baronnashor19.png",
+      "displayName": "纳什男爵",
+      "races": "一只怪乐团",
+      "jobs": "",
+      "price": "7",
+      "chessRole": "物理战士",
+      "attackRange": "2",
+      "hero_EN_name": "DA_BaronNashor19"
+    },
+    {
+      "name": "da_braum19.png",
+      "displayName": "布隆",
+      "races": "大触打击乐",
+      "jobs": "主宰",
+      "price": "3",
+      "chessRole": "魔法坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Braum19"
+    },
+    {
+      "name": "da_briar19.png",
+      "displayName": "贝蕾亚",
+      "races": "离子火花",
+      "jobs": "舞者",
+      "price": "3",
+      "chessRole": "物理刺客",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Briar19"
+    },
+    {
+      "name": "da_camille19.png",
+      "displayName": "卡蜜尔",
+      "races": "摇滚恶魔",
+      "jobs": "舞者",
+      "price": "2",
+      "chessRole": "物理战士",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Camille19"
+    },
+    {
+      "name": "da_draven19.png",
+      "displayName": "德莱文",
+      "races": "大触打击乐",
+      "jobs": "花式射手",
+      "price": "3",
+      "chessRole": "物理术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Draven19"
+    },
+    {
+      "name": "da_drmundo19.png",
+      "displayName": "蒙多医生",
+      "races": "唱片大亨",
+      "jobs": "经纪人",
+      "price": "5",
+      "chessRole": "魔法坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_DrMundo19"
+    },
+    {
+      "name": "da_ekko19.png",
+      "displayName": "艾克",
+      "races": "真实伤害",
+      "jobs": "主宰,天才",
+      "price": "3",
+      "chessRole": "魔法坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Ekko19"
+    },
+    {
+      "name": "da_elise19.png",
+      "displayName": "伊莉丝",
+      "races": "离子火花",
+      "jobs": "主唱",
+      "price": "1",
+      "chessRole": "魔法坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Elise19"
+    },
+    {
+      "name": "da_evelynn19.png",
+      "displayName": "伊芙琳",
+      "races": "K/DA",
+      "jobs": "非主流",
+      "price": "3",
+      "chessRole": "魔法战士",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Evelynn19"
+    },
+    {
+      "name": "da_ezreal19.png",
+      "displayName": "伊泽瑞尔",
+      "races": "心之钢",
+      "jobs": "安可",
+      "price": "2",
+      "chessRole": "物理术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Ezreal19"
+    },
+    {
+      "name": "da_galio19.png",
+      "displayName": "加里奥",
+      "races": "爵士乐",
+      "jobs": "主唱",
+      "price": "3",
+      "chessRole": "魔法坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Galio19"
+    },
+    {
+      "name": "da_garen19.png",
+      "displayName": "盖伦",
+      "races": "合成器浪潮",
+      "jobs": "编舞师",
+      "price": "4",
+      "chessRole": "物理坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Garen19"
+    },
+    {
+      "name": "da_gnar19.png",
+      "displayName": "纳尔",
+      "races": "五杀乐队",
+      "jobs": "花式射手",
+      "price": "1",
+      "chessRole": "混伤专家",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Gnar19"
+    },
+    {
+      "name": "da_gragas19.png",
+      "displayName": "古拉加斯",
+      "races": "K/DA",
+      "jobs": "主宰",
+      "price": "2",
+      "chessRole": "魔法坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Gragas19"
+    },
+    {
+      "name": "da_graves19.png",
+      "displayName": "格雷福斯",
+      "races": "海之歌",
+      "jobs": "非主流",
+      "price": "4",
+      "chessRole": "物理战士",
+      "attackRange": "2",
+      "hero_EN_name": "DA_Graves19"
+    },
+    {
+      "name": "da_gwen19.png",
+      "displayName": "格温",
+      "races": "离子火花,灵罗吉他",
+      "jobs": "",
+      "price": "5",
+      "chessRole": "魔法战士",
+      "attackRange": "2",
+      "hero_EN_name": "DA_Gwen19"
+    },
+    {
+      "name": "da_illaoi19.png",
+      "displayName": "俄洛伊",
+      "races": "大触打击乐",
+      "jobs": "主唱",
+      "price": "2",
+      "chessRole": "魔法坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Illaoi19"
+    },
+    {
+      "name": "da_janna19.png",
+      "displayName": "迦娜",
+      "races": "乐风仙子,国风",
+      "jobs": "天才",
+      "price": "5",
+      "chessRole": "魔法术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Janna19"
+    },
+    {
+      "name": "da_jax19.png",
+      "displayName": "贾克斯",
+      "races": "电子舞曲",
+      "jobs": "护卫,迅击鼓手",
+      "price": "2",
+      "chessRole": "魔法战士",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Jax19"
+    },
+    {
+      "name": "da_jhin19.png",
+      "displayName": "烬",
+      "races": "古典乐",
+      "jobs": "安可",
+      "price": "4",
+      "chessRole": "物理专家",
+      "attackRange": "5",
+      "hero_EN_name": "DA_Jhin19"
+    },
+    {
+      "name": "da_jinx19.png",
+      "displayName": "金克丝",
+      "races": "离子火花",
+      "jobs": "音乐制作人",
+      "price": "4",
+      "chessRole": "物理射手",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Jinx19"
+    },
+    {
+      "name": "da_kaisa19.png",
+      "displayName": "卡莎",
+      "races": "K/DA",
+      "jobs": "花式射手",
+      "price": "3",
+      "chessRole": "物理射手",
+      "attackRange": "5",
+      "hero_EN_name": "DA_Kaisa19"
+    },
+    {
+      "name": "da_karthus19.png",
+      "displayName": "卡尔萨斯",
+      "races": "五杀乐队",
+      "jobs": "法师",
+      "price": "2",
+      "chessRole": "魔法术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Karthus19"
+    },
+    {
+      "name": "da_katarina19.png",
+      "displayName": "卡特琳娜",
+      "races": "古典乐",
+      "jobs": "舞者",
+      "price": "1",
+      "chessRole": "魔法战士",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Katarina19"
+    },
+    {
+      "name": "da_kayle19.png",
+      "displayName": "凯尔",
+      "races": "五杀乐队",
+      "jobs": "迅击鼓手",
+      "price": "4",
+      "chessRole": "魔法射手",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Kayle19"
+    },
+    {
+      "name": "da_kayn19.png",
+      "displayName": "凯隐",
+      "races": "心之钢",
+      "jobs": "舞者",
+      "price": "1",
+      "chessRole": "物理战士",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Kayn19"
+    },
+    {
+      "name": "da_kennen19.png",
+      "displayName": "凯南",
+      "races": "真实伤害",
+      "jobs": "护卫",
+      "price": "1",
+      "chessRole": "魔法坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Kennen19"
+    },
+    {
+      "name": "da_kobuko19.png",
+      "displayName": "可酷伯",
+      "races": "高能流行",
+      "jobs": "主唱",
+      "price": "1",
+      "chessRole": "魔法坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Kobuko19"
+    },
+    {
+      "name": "da_ksante19.png",
+      "displayName": "奎桑提",
+      "races": "心之钢",
+      "jobs": "护卫",
+      "price": "3",
+      "chessRole": "物理坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_KSante19"
+    },
+    {
+      "name": "da_leesin19.png",
+      "displayName": "李青",
+      "races": "国风",
+      "jobs": "",
+      "price": "5",
+      "chessRole": "物理战士",
+      "attackRange": "1",
+      "hero_EN_name": "DA_LeeSin19"
+    },
+    {
+      "name": "da_leona19.png",
+      "displayName": "蕾欧娜",
+      "races": "K/DA",
+      "jobs": "护卫,经纪人",
+      "price": "4",
+      "chessRole": "魔法坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Leona19"
+    },
+    {
+      "name": "da_lillia19.png",
+      "displayName": "莉莉娅",
+      "races": "K/DA",
+      "jobs": "护卫",
+      "price": "1",
+      "chessRole": "魔法坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Lillia19"
+    },
+    {
+      "name": "da_locke19.png",
+      "displayName": "洛克",
+      "races": "摇滚恶魔",
+      "jobs": "迅击鼓手",
+      "price": "4",
+      "chessRole": "魔法刺客",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Locke19"
+    },
+    {
+      "name": "da_lucian19.png",
+      "displayName": "卢锡安",
+      "races": "爵士乐",
+      "jobs": "音乐制作人,安可",
+      "price": "2",
+      "chessRole": "物理术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Lucian19"
+    },
+    {
+      "name": "da_lulu19.png",
+      "displayName": "璐璐",
+      "races": "高能流行",
+      "jobs": "编舞师",
+      "price": "2",
+      "chessRole": "魔法术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Lulu19"
+    },
+    {
+      "name": "da_lux19.png",
+      "displayName": "拉克丝",
+      "races": "离子火花",
+      "jobs": "天才",
+      "price": "2",
+      "chessRole": "魔法术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Lux19"
+    },
+    {
+      "name": "da_malzahar19.png",
+      "displayName": "玛尔扎哈",
+      "races": "作曲家",
+      "jobs": "天才",
+      "price": "3",
+      "chessRole": "魔法术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Malzahar19"
+    },
+    {
+      "name": "da_mel19.png",
+      "displayName": "梅尔",
+      "races": "R&B",
+      "jobs": "法师",
+      "price": "4",
+      "chessRole": "魔法术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Mel19"
+    },
+    {
+      "name": "da_missfortune19.png",
+      "displayName": "厄运小姐",
+      "races": "8比特音乐",
+      "jobs": "音乐制作人",
+      "price": "5",
+      "chessRole": "物理术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_MissFortune19"
+    },
+    {
+      "name": "da_mordekaiser19.png",
+      "displayName": "莫德凯撒",
+      "races": "五杀乐队",
+      "jobs": "",
+      "price": "5",
+      "chessRole": "魔法战士",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Mordekaiser19"
+    },
+    {
+      "name": "da_nasus19.png",
+      "displayName": "内瑟斯",
+      "races": "古典乐",
+      "jobs": "护卫",
+      "price": "2",
+      "chessRole": "魔法坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Nasus19"
+    },
+    {
+      "name": "da_neeko19.png",
+      "displayName": "妮蔻",
+      "races": "K/DA",
+      "jobs": "安可,天才",
+      "price": "1",
+      "chessRole": "魔法术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Neeko19"
+    },
+    {
+      "name": "da_nidalee19.png",
+      "displayName": "奈德丽",
+      "races": "马里亚奇",
+      "jobs": "编舞师",
+      "price": "5",
+      "chessRole": "魔法战士",
+      "attackRange": "6",
+      "hero_EN_name": "DA_Nidalee19"
+    },
+    {
+      "name": "da_nunu19.png",
+      "displayName": "努努和威朗普",
+      "races": "迪斯科",
+      "jobs": "主唱",
+      "price": "5",
+      "chessRole": "魔法专家",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Nunu19"
+    },
+    {
+      "name": "da_olaf19.png",
+      "displayName": "奥拉夫",
+      "races": "五杀乐队,摇滚恶魔",
+      "jobs": "主宰",
+      "price": "1",
+      "chessRole": "物理坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Olaf19"
+    },
+    {
+      "name": "da_pyke19.png",
+      "displayName": "派克",
+      "races": "摇滚恶魔",
+      "jobs": "非主流",
+      "price": "5",
+      "chessRole": "物理战士",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Pyke19"
+    },
+    {
+      "name": "da_qiyana19.png",
+      "displayName": "奇亚娜",
+      "races": "真实伤害",
+      "jobs": "非主流",
+      "price": "2",
+      "chessRole": "物理战士",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Qiyana19"
+    },
+    {
+      "name": "da_rakan19.png",
+      "displayName": "洛",
+      "races": "幻翎BOYS",
+      "jobs": "编舞师",
+      "price": "7",
+      "chessRole": "魔法刺客",
+      "attackRange": "2",
+      "hero_EN_name": "DA_Rakan19"
+    },
+    {
+      "name": "da_rell19.png",
+      "displayName": "芮尔",
+      "races": "R&B,节奏大师",
+      "jobs": "",
+      "price": "5",
+      "chessRole": "魔法坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Rell19"
+    },
+    {
+      "name": "da_renataglasc19.png",
+      "displayName": "烈娜塔·戈拉斯克",
+      "races": "古典乐",
+      "jobs": "编舞师",
+      "price": "2",
+      "chessRole": "魔法术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_RenataGlasc19"
+    },
+    {
+      "name": "da_renekton19.png",
+      "displayName": "雷克顿",
+      "races": "海之歌",
+      "jobs": "主唱",
+      "price": "2",
+      "chessRole": "物理坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Renekton19"
+    },
+    {
+      "name": "da_samira19.png",
+      "displayName": "莎弥拉",
+      "races": "古典乐",
+      "jobs": "非主流,花式射手",
+      "price": "2",
+      "chessRole": "物理术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Samira19"
+    },
+    {
+      "name": "da_senna19.png",
+      "displayName": "赛娜",
+      "races": "真实伤害",
+      "jobs": "音乐制作人",
+      "price": "3",
+      "chessRole": "物理术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Senna19"
+    },
+    {
+      "name": "da_seraphine19_indie.png",
+      "displayName": "萨勒芬妮",
+      "races": "独立音乐人",
+      "jobs": "",
+      "price": "2",
+      "chessRole": "魔法术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Seraphine19_Indie"
+    },
+    {
+      "name": "da_sett19.png",
+      "displayName": "瑟提",
+      "races": "心之钢",
+      "jobs": "主唱",
+      "price": "1",
+      "chessRole": "物理坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Sett19"
+    },
+    {
+      "name": "da_shyvana19.png",
+      "displayName": "希瓦娜",
+      "races": "离子火花",
+      "jobs": "主唱",
+      "price": "4",
+      "chessRole": "魔法坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Shyvana19"
+    },
+    {
+      "name": "da_smeech19.png",
+      "displayName": "史密奇",
+      "races": "爵士乐",
+      "jobs": "舞者",
+      "price": "7",
+      "chessRole": "物理专家",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Smeech19"
+    },
+    {
+      "name": "da_sona19.png",
+      "displayName": "娑娜",
+      "races": "音乐总监",
+      "jobs": "合奏",
+      "price": "7",
+      "chessRole": "魔法专家",
+      "attackRange": "10",
+      "hero_EN_name": "DA_Sona19"
+    },
+    {
+      "name": "da_swain19.png",
+      "displayName": "斯维因",
+      "races": "摇滚恶魔",
+      "jobs": "法师,主唱",
+      "price": "3",
+      "chessRole": "魔法坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Swain19"
+    },
+    {
+      "name": "da_syndra19.png",
+      "displayName": "辛德拉",
+      "races": "海之歌",
+      "jobs": "编舞师",
+      "price": "3",
+      "chessRole": "魔法术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Syndra19"
+    },
+    {
+      "name": "da_taliyah19.png",
+      "displayName": "塔莉垭",
+      "races": "海之歌",
+      "jobs": "安可",
+      "price": "5",
+      "chessRole": "魔法术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Taliyah19"
+    },
+    {
+      "name": "da_taric19.png",
+      "displayName": "塔里克",
+      "races": "海之歌",
+      "jobs": "主宰",
+      "price": "1",
+      "chessRole": "魔法坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Taric19"
+    },
+    {
+      "name": "da_teemo19.png",
+      "displayName": "提莫",
+      "races": "高能流行,气氛大王",
+      "jobs": "",
+      "price": "5",
+      "chessRole": "魔法术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Teemo19"
+    },
+    {
+      "name": "da_thresh19.png",
+      "displayName": "锤石",
+      "races": "古典乐",
+      "jobs": "主唱",
+      "price": "4",
+      "chessRole": "魔法坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Thresh19"
+    },
+    {
+      "name": "da_tibbers19.png",
+      "displayName": "提伯斯",
+      "races": "离子火花",
+      "jobs": "护卫",
+      "price": "3",
+      "chessRole": "物理坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Tibbers19"
+    },
+    {
+      "name": "da_tristana19.png",
+      "displayName": "崔丝塔娜",
+      "races": "高能流行",
+      "jobs": "音乐制作人",
+      "price": "2",
+      "chessRole": "物理术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Tristana19"
+    },
+    {
+      "name": "da_twistedfate19.png",
+      "displayName": "崔斯特",
+      "races": "探戈",
+      "jobs": "花式射手",
+      "price": "5",
+      "chessRole": "魔法射手",
+      "attackRange": "4",
+      "hero_EN_name": "DA_TwistedFate19"
+    },
+    {
+      "name": "da_varus19.png",
+      "displayName": "韦鲁斯",
+      "races": "摇滚恶魔",
+      "jobs": "安可",
+      "price": "1",
+      "chessRole": "物理术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Varus19"
+    },
+    {
+      "name": "da_vayne19.png",
+      "displayName": "薇恩",
+      "races": "摇滚恶魔",
+      "jobs": "花式射手",
+      "price": "4",
+      "chessRole": "物理射手",
+      "attackRange": "5",
+      "hero_EN_name": "DA_Vayne19"
+    },
+    {
+      "name": "da_vi19.png",
+      "displayName": "蔚",
+      "races": "电子舞曲",
+      "jobs": "主宰",
+      "price": "5",
+      "chessRole": "物理战士",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Vi19"
+    },
+    {
+      "name": "da_viego19.png",
+      "displayName": "佛耶戈",
+      "races": "五杀乐队",
+      "jobs": "编舞师,舞者",
+      "price": "3",
+      "chessRole": "物理战士",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Viego19"
+    },
+    {
+      "name": "da_vladimir19.png",
+      "displayName": "弗拉基米尔",
+      "races": "古典乐",
+      "jobs": "法师",
+      "price": "5",
+      "chessRole": "魔法战士",
+      "attackRange": "2",
+      "hero_EN_name": "DA_Vladimir19"
+    },
+    {
+      "name": "da_wukong19.png",
+      "displayName": "孙悟空",
+      "races": "国风",
+      "jobs": "",
+      "price": "4",
+      "chessRole": "物理坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Wukong19"
+    },
+    {
+      "name": "da_xayah19.png",
+      "displayName": "霞",
+      "races": "国风",
+      "jobs": "音乐制作人",
+      "price": "4",
+      "chessRole": "物理术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Xayah19"
+    },
+    {
+      "name": "da_yasuo19.png",
+      "displayName": "亚索",
+      "races": "真实伤害",
+      "jobs": "舞者",
+      "price": "4",
+      "chessRole": "物理战士",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Yasuo19"
+    },
+    {
+      "name": "da_yone19.png",
+      "displayName": "永恩",
+      "races": "心之钢",
+      "jobs": "舞者",
+      "price": "4",
+      "chessRole": "物理战士",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Yone19"
+    },
+    {
+      "name": "da_yorick19.png",
+      "displayName": "约里克",
+      "races": "五杀乐队",
+      "jobs": "主宰",
+      "price": "4",
+      "chessRole": "魔法坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Yorick19"
+    },
+    {
+      "name": "da_yunara19.png",
+      "displayName": "芸阿娜",
+      "races": "离子火花",
+      "jobs": "迅击鼓手",
+      "price": "1",
+      "chessRole": "物理射手",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Yunara19"
+    },
+    {
+      "name": "da_yuumi19.png",
+      "displayName": "悠米",
+      "races": "大触打击乐",
+      "jobs": "安可",
+      "price": "4",
+      "chessRole": "魔法术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Yuumi19"
+    },
+    {
+      "name": "da_zac19.png",
+      "displayName": "扎克",
+      "races": "海之歌",
+      "jobs": "主宰",
+      "price": "4",
+      "chessRole": "魔法坦克",
+      "attackRange": "1",
+      "hero_EN_name": "DA_Zac19"
+    },
+    {
+      "name": "da_zeri19.png",
+      "displayName": "泽丽",
+      "races": "哥特",
+      "jobs": "迅击鼓手",
+      "price": "5",
+      "chessRole": "物理术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Zeri19"
+    },
+    {
+      "name": "da_ziggs19.png",
+      "displayName": "吉格斯",
+      "races": "高能流行",
+      "jobs": "法师,迅击鼓手",
+      "price": "1",
+      "chessRole": "魔法射手",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Ziggs19"
+    },
+    {
+      "name": "da_zoe19.png",
+      "displayName": "佐伊",
+      "races": "海之歌",
+      "jobs": "法师",
+      "price": "1",
+      "chessRole": "魔法术师",
+      "attackRange": "4",
+      "hero_EN_name": "DA_Zoe19"
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "version": "16.24",
+  "season": "2026.S19",
+  "modeId": "1",
+  "time": "2026-12-23 17:48:22",
+  "data": [
+    {
+      "name": "说唱女王",
+      "race_color_list": "1:5",
+      "level": {
+        "1": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_akali_truedamage19_uniquetrait.png"
+    },
+    {
+      "name": "乡村音乐",
+      "race_color_list": "1:5",
+      "level": {
+        "1": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_alistar19_uniquetrait.png"
+    },
+    {
+      "name": "EMO",
+      "race_color_list": "1:5",
+      "level": {
+        "1": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_amumu19_uniquetrait.png"
+    },
+    {
+      "name": "一只怪乐团",
+      "race_color_list": "1:5",
+      "level": {
+        "1": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_baronnashor19_uniquetrait.png"
+    },
+    {
+      "name": "摇滚恶魔",
+      "race_color_list": "3:1,4:2,5:2,7:3",
+      "level": {
+        "3": true,
+        "4": true,
+        "5": true,
+        "7": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_demonvision19.png"
+    },
+    {
+      "name": "唱片大亨",
+      "race_color_list": "1:5",
+      "level": {
+        "1": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_drmundo19_uniquetrait.png"
+    },
+    {
+      "name": "电子舞曲",
+      "race_color_list": "2:3",
+      "level": {
+        "2": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_edm19.png"
+    },
+    {
+      "name": "合成器浪潮",
+      "race_color_list": "1:5",
+      "level": {
+        "1": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_garen19_uniquetrait.png"
+    },
+    {
+      "name": "高能流行",
+      "race_color_list": "2:1,3:2,4:2,5:3",
+      "level": {
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_glitterbomb19.png"
+    },
+    {
+      "name": "灵罗吉他",
+      "race_color_list": "1:5",
+      "level": {
+        "1": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_gwen19_uniquetrait.png"
+    },
+    {
+      "name": "心之钢",
+      "race_color_list": "1:1,3:2,5:2,7:4",
+      "level": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "7": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_heartsteel19.png"
+    },
+    {
+      "name": "国风",
+      "race_color_list": "2:1,3:2,4:3",
+      "level": {
+        "2": true,
+        "3": true,
+        "4": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_heavenscale19.png"
+    },
+    {
+      "name": "大触打击乐",
+      "race_color_list": "2:1,3:2,4:3",
+      "level": {
+        "2": true,
+        "3": true,
+        "4": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_illbeats19.png"
+    },
+    {
+      "name": "离子火花",
+      "race_color_list": "3:1,5:2,7:3,10:4",
+      "level": {
+        "3": true,
+        "5": true,
+        "7": true,
+        "10": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_ionicspark19.png"
+    },
+    {
+      "name": "乐风仙子",
+      "race_color_list": "1:5",
+      "level": {
+        "1": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_janna19_uniquetrait.png"
+    },
+    {
+      "name": "爵士乐",
+      "race_color_list": "2:1,3:2,4:3",
+      "level": {
+        "2": true,
+        "3": true,
+        "4": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_jazz19.png"
+    },
+    {
+      "name": "K/DA",
+      "race_color_list": "3:1,5:2,7:2,10:2,13:2,15:3,21:4",
+      "level": {
+        "3": true,
+        "5": true,
+        "7": true,
+        "10": true,
+        "13": true,
+        "15": true,
+        "21": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_kda19.png"
+    },
+    {
+      "name": "作曲家",
+      "race_color_list": "1:5",
+      "level": {
+        "1": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_malzahar19_uniquetrait.png"
+    },
+    {
+      "name": "8比特音乐",
+      "race_color_list": "1:5",
+      "level": {
+        "1": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_missfortune19_uniquetrait.png"
+    },
+    {
+      "name": "马里亚奇",
+      "race_color_list": "1:5",
+      "level": {
+        "1": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_nidalee19_uniquetrait.png"
+    },
+    {
+      "name": "迪斯科",
+      "race_color_list": "1:5",
+      "level": {
+        "1": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_nunu19_uniquetrait.png"
+    },
+    {
+      "name": "海之歌",
+      "race_color_list": "3:1,5:2,7:3",
+      "level": {
+        "3": true,
+        "5": true,
+        "7": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_oceansong19.png"
+    },
+    {
+      "name": "五杀乐队",
+      "race_color_list": "3:1,5:2,7:4",
+      "level": {
+        "3": true,
+        "5": true,
+        "7": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_pentakill19.png"
+    },
+    {
+      "name": "幻翎BOYS",
+      "race_color_list": "1:5",
+      "level": {
+        "1": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_rakan19_uniquetrait.png"
+    },
+    {
+      "name": "节奏大师",
+      "race_color_list": "1:5",
+      "level": {
+        "1": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_rell19_uniquetrait.png"
+    },
+    {
+      "name": "R&B",
+      "race_color_list": "1:1,2:3",
+      "level": {
+        "1": true,
+        "2": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_rnb19.png"
+    },
+    {
+      "name": "独立音乐人",
+      "race_color_list": "1:5",
+      "level": {
+        "1": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_seraphine19_indietrait.png"
+    },
+    {
+      "name": "明日新星",
+      "race_color_list": "1:5",
+      "level": {
+        "1": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_seraphine19_risingstartrait.png"
+    },
+    {
+      "name": "超级巨星",
+      "race_color_list": "1:5",
+      "level": {
+        "1": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_seraphine19_superstartrait.png"
+    },
+    {
+      "name": "音乐总监",
+      "race_color_list": "1:5",
+      "level": {
+        "1": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_sona19_uniquetrait.png"
+    },
+    {
+      "name": "气氛大王",
+      "race_color_list": "1:5",
+      "level": {
+        "1": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_teemo19_uniquetrait.png"
+    },
+    {
+      "name": "真实伤害",
+      "race_color_list": "3:1,5:4",
+      "level": {
+        "3": true,
+        "5": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_truedamage19.png"
+    },
+    {
+      "name": "探戈",
+      "race_color_list": "1:5",
+      "level": {
+        "1": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_twistedfate19_uniquetrait.png"
+    },
+    {
+      "name": "古典乐",
+      "race_color_list": "2:1,4:2,6:3",
+      "level": {
+        "2": true,
+        "4": true,
+        "6": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_virtuosos19.png"
+    },
+    {
+      "name": "哥特",
+      "race_color_list": "1:5",
+      "level": {
+        "1": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_zeri19_uniquetrait.png"
+    }
+  ]
+}

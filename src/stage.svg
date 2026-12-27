@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" preserveAspectRatio="xMidYMid slice">
+<defs>
+  <linearGradient id="floor" x2="0" y2="1">
+    <stop stop-color="#111730"/><stop offset=".35" stop-color="#1e2147"/><stop offset=".71" stop-color="#181d39"/><stop offset="1" stop-color="#111a2b"/>
+  </linearGradient>
+  <linearGradient id="eq" x2="0" y2="1"><stop stop-color="#beb0ff"/><stop offset=".35" stop-color="#8762fc"/><stop offset="1" stop-color="#493795" stop-opacity=".1"/></linearGradient>
+  <linearGradient id="fade" x2=".08" y2="1"><stop stop-color="#9d79ff" stop-opacity=".48"/><stop offset="1" stop-color="#b87afa" stop-opacity="0"/></linearGradient>
+  <linearGradient id="rim" x2="1" y2="0"><stop stop-color="#997cfc"/><stop offset=".43" stop-color="#617ddd" stop-opacity=".22"/><stop offset=".58" stop-color="#56c9ed" stop-opacity=".2"/><stop offset="1" stop-color="#49d4dd"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#7045d8" stop-opacity=".6"/><stop offset="1" stop-color="#702de1" stop-opacity="0"/></radialGradient>
+  <radialGradient id="teal"><stop stop-color="#267baf" stop-opacity=".68"/><stop offset="1" stop-color="#215597" stop-opacity="0"/></radialGradient>
+  <pattern id="dot" width="12" height="12" patternUnits="userSpaceOnUse"><path stroke="#c5e5ff" stroke-linecap="round" stroke-width="1.3" d="M2 2h.2"/></pattern>
+  <pattern id="wall" width="16" height="8" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="12" height="5" rx=".8" fill="#fff"/></pattern>
+  <mask id="led">
+    <path fill="url(#wall)" d="M0 49h16v53h16v-30h16v76h16v-22h16v38h16v-11h16v37h16v-17h16v39h16v-16h16v32h16v-40h16v58h16v-9h16v14h16v-30h16v74H0z"/>
+  </mask>
+  <g id="speakers">
+    <path stroke="#666baa" fill="#070b1a" stroke-width="2" d="M-3 180l59 39 22 137-90 37z"/>
+    <g fill="#121329" stroke="#8b72ce">
+      <ellipse cx="28" cy="280" rx="24" ry="38" stroke-width="2"/><ellipse cx="28" cy="280" rx="19" ry="32" stroke-opacity=".5"/>
+      <ellipse cx="28" cy="280" rx="9" ry="15" stroke-width="2"/><ellipse cx="24" cy="221" rx="13" ry="16"/>
+    </g>
+    <path fill="none" stroke="#8473dc" d="m0 362 96-39 13 8-115 49z"/>
+  </g>
+  <g id="wing">
+    <rect mask="url(#led)" width="300" height="298" fill="url(#eq)" opacity=".64"/>
+    <path d="M19 0h30l239 301-119 32zM112 0h13l119 221z" fill="url(#fade)" opacity=".6"/>
+    <path d="M0 40 352 293M0 144 270 309M0 434 255 316M168 0 324 166" stroke="#b694ff" stroke-opacity=".28" fill="none"/>
+    <use href="#speakers" opacity=".7"/>
+  </g>
+</defs>
+<rect width="900" height="500" fill="url(#floor)"/>
+<ellipse cx="102" cy="100" rx="420" ry="325" fill="url(#halo)"/>
+<ellipse cx="838" cy="170" rx="365" ry="310" fill="url(#teal)"/>
+<rect width="900" height="500" fill="url(#dot)" opacity=".12"/>
+<g opacity=".84">
+  <use href="#wing"/>
+  <use href="#wing" transform="translate(900 0) scale(-1 1)" opacity=".74"/>
+</g>
+<path fill="#0c1426" opacity=".42" d="M0 419 144 100h612l144 319v81H0z"/>
+<g stroke="url(#rim)" fill="none">
+  <path opacity=".34" d="M0 443 149 69h602l149 374 M0 476l160-395h580l160 395"/>
+  <path opacity=".48" d="M0 424 120 72H780l120 352 M0 474l98-16h704l98 16" stroke-width="2.5"/>
+  <ellipse cx="450" cy="249" rx="491" ry="213" opacity=".28"/>
+  <ellipse cx="450" cy="249" rx="519" ry="225" opacity=".17" stroke-width="5"/>
+  <ellipse cx="450" cy="249" rx="540" ry="235" opacity=".42" stroke-dasharray="13 6"/>
+  <ellipse cx="450" cy="259" rx="255" ry="136" opacity=".16" stroke-width="3"/>
+  <ellipse cx="450" cy="259" rx="235" ry="125" opacity=".18"/>
+  <ellipse cx="450" cy="259" rx="78" ry="46" opacity=".18"/>
+</g>
+<g stroke="#c1f4ff" fill="none" opacity=".56" stroke-width="1.6">
+  <path d="m67 103 3 11-3 11-3-11zM57 114h20 M831 341l3 8-3 9-2-9zM824 349h14M869 77l-2 8 2 8 2-8zM863 85h13 M133 417h9m-4-5v10"/>
+</g>
+<path d="M0 0h900v500H0z" fill="#0d1022" opacity=".2"/>
+</svg>

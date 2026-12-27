@@ -1,0 +1,149 @@
+{
+  "version": "16.24",
+  "season": "2026.S19",
+  "modeId": "1",
+  "time": "2026-12-23 17:48:22",
+  "data": [
+    {
+      "name": "法师",
+      "job_color_list": "2:1,4:2,6:3",
+      "level": {
+        "2": true,
+        "4": true,
+        "6": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_arcanist19.png"
+    },
+    {
+      "name": "护卫",
+      "job_color_list": "2:1,4:2,6:3",
+      "level": {
+        "2": true,
+        "4": true,
+        "6": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_bodyguard19.png"
+    },
+    {
+      "name": "编舞师",
+      "job_color_list": "2:1,3:2,4:2,5:3",
+      "level": {
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_choreographer19.png"
+    },
+    {
+      "name": "合奏",
+      "job_color_list": "3:1,5:3",
+      "level": {
+        "3": true,
+        "5": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_collab19.png"
+    },
+    {
+      "name": "安可",
+      "job_color_list": "2:1,4:3",
+      "level": {
+        "2": true,
+        "4": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_encore19.png"
+    },
+    {
+      "name": "主唱",
+      "job_color_list": "2:1,4:2,6:3",
+      "level": {
+        "2": true,
+        "4": true,
+        "6": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_frontman19.png"
+    },
+    {
+      "name": "音乐制作人",
+      "job_color_list": "2:1,4:3",
+      "level": {
+        "2": true,
+        "4": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_hitmaker19.png"
+    },
+    {
+      "name": "主宰",
+      "job_color_list": "2:1,4:2,6:3",
+      "level": {
+        "2": true,
+        "4": true,
+        "6": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_juggernaut19.png"
+    },
+    {
+      "name": "经纪人",
+      "job_color_list": "2:1,3:3,4:3",
+      "level": {
+        "2": true,
+        "3": true,
+        "4": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_manager19.png"
+    },
+    {
+      "name": "舞者",
+      "job_color_list": "2:1,4:2,6:3",
+      "level": {
+        "2": true,
+        "4": true,
+        "6": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_mosher19.png"
+    },
+    {
+      "name": "天才",
+      "job_color_list": "2:1,3:2,4:2,5:3",
+      "level": {
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_prodigy19.png"
+    },
+    {
+      "name": "非主流",
+      "job_color_list": "2:1,3:2,4:2,5:3",
+      "level": {
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_renegade19.png"
+    },
+    {
+      "name": "迅击鼓手",
+      "job_color_list": "2:1,3:2,4:2,5:3",
+      "level": {
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_swiftstriker19.png"
+    },
+    {
+      "name": "花式射手",
+      "job_color_list": "2:1,3:2,4:3",
+      "level": {
+        "2": true,
+        "3": true,
+        "4": true
+      },
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_trickshot19.png"
+    }
+  ]
+}

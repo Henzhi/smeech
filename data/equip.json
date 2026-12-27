@@ -1,0 +1,505 @@
+{
+  "version": "16.24",
+  "season": "2026.S19",
+  "modeId": "1",
+  "time": "2026-12-23 17:48:25",
+  "data": [
+    {
+      "name": "适应性头盔",
+      "type": "2",
+      "englishName": "DA_AdaptiveHelm",
+      "formula": "DA_Component_TearOfTheGoddess,DA_Component_NegatronCloak",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_adaptivehelm.png"
+    },
+    {
+      "name": "大天使之杖",
+      "type": "2",
+      "englishName": "DA_ArchangelsStaff",
+      "formula": "DA_Component_NeedlesslyLargeRod,DA_Component_TearOfTheGoddess",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_archangelsstaff.png"
+    },
+    {
+      "name": "饮血剑",
+      "type": "2",
+      "englishName": "DA_Bloodthirster",
+      "formula": "DA_Component_BFSword,DA_Component_NegatronCloak",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_bloodthirster.png"
+    },
+    {
+      "name": "蓝霸符",
+      "type": "2",
+      "englishName": "DA_BlueBuff",
+      "formula": "DA_Component_TearOfTheGoddess,DA_Component_TearOfTheGoddess",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_bluebuff.png"
+    },
+    {
+      "name": "棘刺背心",
+      "type": "2",
+      "englishName": "DA_BrambleVest",
+      "formula": "DA_Component_ChainVest,DA_Component_ChainVest",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_bramblevest.png"
+    },
+    {
+      "name": "暴风大剑",
+      "type": "1",
+      "englishName": "DA_Component_BFSword",
+      "formula": "",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_component_bfsword.png"
+    },
+    {
+      "name": "锁子甲",
+      "type": "1",
+      "englishName": "DA_Component_ChainVest",
+      "formula": "",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_component_chainvest.png"
+    },
+    {
+      "name": "金锅锅",
+      "type": "1",
+      "englishName": "DA_Component_FryingPan",
+      "formula": "",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_component_fryingpan.png"
+    },
+    {
+      "name": "巨人腰带",
+      "type": "1",
+      "englishName": "DA_Component_GiantsBelt",
+      "formula": "",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_component_giantsbelt.png"
+    },
+    {
+      "name": "无用大棒",
+      "type": "1",
+      "englishName": "DA_Component_NeedlesslyLargeRod",
+      "formula": "",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_component_needlesslylargerod.png"
+    },
+    {
+      "name": "负极斗篷",
+      "type": "1",
+      "englishName": "DA_Component_NegatronCloak",
+      "formula": "",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_component_negatroncloak.png"
+    },
+    {
+      "name": "反曲之弓",
+      "type": "1",
+      "englishName": "DA_Component_RecurveBow",
+      "formula": "",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_component_recurvebow.png"
+    },
+    {
+      "name": "拳套",
+      "type": "1",
+      "englishName": "DA_Component_SparringGloves",
+      "formula": "",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_component_sparringgloves.png"
+    },
+    {
+      "name": "金铲铲",
+      "type": "1",
+      "englishName": "DA_Component_Spatula",
+      "formula": "",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_component_spatula.png"
+    },
+    {
+      "name": "女神之泪",
+      "type": "1",
+      "englishName": "DA_Component_TearOfTheGoddess",
+      "formula": "",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_component_tearofthegoddess.png"
+    },
+    {
+      "name": "冕卫",
+      "type": "2",
+      "englishName": "DA_Crownguard",
+      "formula": "DA_Component_NeedlesslyLargeRod,DA_Component_ChainVest",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_crownguard.png"
+    },
+    {
+      "name": "死亡之刃",
+      "type": "2",
+      "englishName": "DA_Deathblade",
+      "formula": "DA_Component_BFSword,DA_Component_BFSword",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_deathblade.png"
+    },
+    {
+      "name": "巨龙之爪",
+      "type": "2",
+      "englishName": "DA_DragonsClaw",
+      "formula": "DA_Component_NegatronCloak,DA_Component_NegatronCloak",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_dragonsclaw.png"
+    },
+    {
+      "name": "夜之锋刃",
+      "type": "2",
+      "englishName": "DA_EdgeOfNight",
+      "formula": "DA_Component_BFSword,DA_Component_ChainVest",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_edgeofnight.png"
+    },
+    {
+      "name": "薄暮法袍",
+      "type": "2",
+      "englishName": "DA_Evenshroud",
+      "formula": "DA_Component_NegatronCloak,DA_Component_GiantsBelt",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_evenshroud.png"
+    },
+    {
+      "name": "石像鬼石板甲",
+      "type": "2",
+      "englishName": "DA_GargoyleStoneplate",
+      "formula": "DA_Component_ChainVest,DA_Component_NegatronCloak",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_gargoylestoneplate.png"
+    },
+    {
+      "name": "巨人杀手",
+      "type": "2",
+      "englishName": "DA_GiantSlayer",
+      "formula": "DA_Component_RecurveBow,DA_Component_BFSword",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_giantslayer.png"
+    },
+    {
+      "name": "鬼索的狂暴之刃",
+      "type": "2",
+      "englishName": "DA_GuinsoosRageblade",
+      "formula": "DA_Component_RecurveBow,DA_Component_NeedlesslyLargeRod",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_guinsoosrageblade.png"
+    },
+    {
+      "name": "正义之手",
+      "type": "2",
+      "englishName": "DA_HandOfJustice",
+      "formula": "DA_Component_TearOfTheGoddess,DA_Component_SparringGloves",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_handofjustice.png"
+    },
+    {
+      "name": "海克斯科技枪刃",
+      "type": "2",
+      "englishName": "DA_HextechGunblade",
+      "formula": "DA_Component_BFSword,DA_Component_NeedlesslyLargeRod",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_hextechgunblade.png"
+    },
+    {
+      "name": "无尽之刃",
+      "type": "2",
+      "englishName": "DA_InfinityEdge",
+      "formula": "DA_Component_BFSword,DA_Component_SparringGloves",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_infinityedge.png"
+    },
+    {
+      "name": "离子火花",
+      "type": "2",
+      "englishName": "DA_IonicSpark",
+      "formula": "DA_Component_NeedlesslyLargeRod,DA_Component_NegatronCloak",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_ionicspark.png"
+    },
+    {
+      "name": "珠光护手",
+      "type": "2",
+      "englishName": "DA_JeweledGauntlet",
+      "formula": "DA_Component_SparringGloves,DA_Component_NeedlesslyLargeRod",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_jeweledgauntlet.png"
+    },
+    {
+      "name": "海妖之怒",
+      "type": "2",
+      "englishName": "DA_KrakensFury",
+      "formula": "DA_Component_RecurveBow,DA_Component_NegatronCloak",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_krakensfury.png"
+    },
+    {
+      "name": "最后的轻语",
+      "type": "2",
+      "englishName": "DA_LastWhisper",
+      "formula": "DA_Component_RecurveBow,DA_Component_SparringGloves",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_lastwhisper.png"
+    },
+    {
+      "name": "莫雷洛秘典",
+      "type": "2",
+      "englishName": "DA_Morellonomicon",
+      "formula": "DA_Component_GiantsBelt,DA_Component_NeedlesslyLargeRod",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_morellonomicon.png"
+    },
+    {
+      "name": "纳什之牙",
+      "type": "2",
+      "englishName": "DA_NashorsTooth",
+      "formula": "DA_Component_RecurveBow,DA_Component_GiantsBelt",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_nashorstooth.png"
+    },
+    {
+      "name": "圣盾使的誓约",
+      "type": "2",
+      "englishName": "DA_ProtectorsVow",
+      "formula": "DA_Component_ChainVest,DA_Component_TearOfTheGoddess",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_protectorsvow.png"
+    },
+    {
+      "name": "水银",
+      "type": "2",
+      "englishName": "DA_Quicksilver",
+      "formula": "DA_Component_NegatronCloak,DA_Component_SparringGloves",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_quicksilver.png"
+    },
+    {
+      "name": "灭世者的死亡之帽",
+      "type": "2",
+      "englishName": "DA_RabadonsDeathcap",
+      "formula": "DA_Component_NeedlesslyLargeRod,DA_Component_NeedlesslyLargeRod",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_rabadonsdeathcap.png"
+    },
+    {
+      "name": "红霸符",
+      "type": "2",
+      "englishName": "DA_RedBuff",
+      "formula": "DA_Component_RecurveBow,DA_Component_RecurveBow",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_redbuff.png"
+    },
+    {
+      "name": "朔极之矛",
+      "type": "2",
+      "englishName": "DA_SpearOfShojin",
+      "formula": "DA_Component_TearOfTheGoddess,DA_Component_BFSword",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_spearofshojin.png"
+    },
+    {
+      "name": "振奋盔甲",
+      "type": "2",
+      "englishName": "DA_SpiritVisage",
+      "formula": "DA_Component_GiantsBelt,DA_Component_TearOfTheGoddess",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_spiritvisage.png"
+    },
+    {
+      "name": "坚定之心",
+      "type": "2",
+      "englishName": "DA_SteadfastHeart",
+      "formula": "DA_Component_ChainVest,DA_Component_SparringGloves",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_steadfastheart.png"
+    },
+    {
+      "name": "斯特拉克的挑战护手",
+      "type": "2",
+      "englishName": "DA_SteraksGage",
+      "formula": "DA_Component_BFSword,DA_Component_GiantsBelt",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_steraksgage.png"
+    },
+    {
+      "name": "强袭者的链枷",
+      "type": "2",
+      "englishName": "DA_StrikersFlail",
+      "formula": "DA_Component_GiantsBelt,DA_Component_SparringGloves",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_strikersflail.png"
+    },
+    {
+      "name": "日炎斗篷",
+      "type": "2",
+      "englishName": "DA_SunfireCape",
+      "formula": "DA_Component_ChainVest,DA_Component_GiantsBelt",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_sunfirecape.png"
+    },
+    {
+      "name": "金锅铲冠冕",
+      "type": "2",
+      "englishName": "DA_TacticiansCape",
+      "formula": "DA_Component_Spatula,DA_Component_FryingPan",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_tacticianscape.png"
+    },
+    {
+      "name": "金铲铲冠冕",
+      "type": "2",
+      "englishName": "DA_TacticiansCrown",
+      "formula": "DA_Component_Spatula,DA_Component_Spatula",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_tacticianscrown.png"
+    },
+    {
+      "name": "金锅锅冠冕",
+      "type": "2",
+      "englishName": "DA_TacticiansShield",
+      "formula": "DA_Component_FryingPan,DA_Component_FryingPan",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_tacticiansshield.png"
+    },
+    {
+      "name": "窃贼手套",
+      "type": "2",
+      "englishName": "DA_ThiefsGloves",
+      "formula": "DA_Component_SparringGloves,DA_Component_SparringGloves",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_thiefsgloves.png"
+    },
+    {
+      "name": "泰坦的坚决",
+      "type": "2",
+      "englishName": "DA_TitansResolve",
+      "formula": "DA_Component_RecurveBow,DA_Component_ChainVest",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_titansresolve.png"
+    },
+    {
+      "name": "虚空之杖",
+      "type": "2",
+      "englishName": "DA_VoidStaff",
+      "formula": "DA_Component_RecurveBow,DA_Component_TearOfTheGoddess",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_voidstaff.png"
+    },
+    {
+      "name": "狂徒铠甲",
+      "type": "2",
+      "englishName": "DA_WarmogsArmor",
+      "formula": "DA_Component_GiantsBelt,DA_Component_GiantsBelt",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_warmogsarmor.png"
+    },
+    {
+      "name": "法师纹章",
+      "type": "2",
+      "englishName": "DA_Arcanist19_Emblem",
+      "formula": "DA_Component_FryingPan,DA_Component_NeedlesslyLargeRod",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_arcanist19_emblem.png"
+    },
+    {
+      "name": "护卫纹章",
+      "type": "2",
+      "englishName": "DA_Bodyguard19_Emblem",
+      "formula": "DA_Component_FryingPan,DA_Component_ChainVest",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_bodyguard19_emblem.png"
+    },
+    {
+      "name": "编舞师纹章",
+      "type": "5",
+      "englishName": "DA_Choreographer19_Emblem",
+      "formula": "",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_choreographer19_emblem.png"
+    },
+    {
+      "name": "摇滚恶魔纹章",
+      "type": "2",
+      "englishName": "DA_DemonVision19_Emblem",
+      "formula": "DA_Component_Spatula,DA_Component_SparringGloves",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_demonvision19_emblem.png"
+    },
+    {
+      "name": "主唱纹章",
+      "type": "2",
+      "englishName": "DA_Frontman19_Emblem",
+      "formula": "DA_Component_FryingPan,DA_Component_GiantsBelt",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_frontman19_emblem.png"
+    },
+    {
+      "name": "高能流行纹章",
+      "type": "5",
+      "englishName": "DA_GlitterBomb19_Emblem",
+      "formula": "",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_glitterbomb19_emblem.png"
+    },
+    {
+      "name": "心之钢纹章",
+      "type": "2",
+      "englishName": "DA_Heartsteel19_Emblem",
+      "formula": "DA_Component_Spatula,DA_Component_ChainVest",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_heartsteel19_emblem.png"
+    },
+    {
+      "name": "音乐制作人纹章",
+      "type": "2",
+      "englishName": "DA_Hitmaker19_Emblem",
+      "formula": "DA_Component_FryingPan,DA_Component_BFSword",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_hitmaker19_emblem.png"
+    },
+    {
+      "name": "大触打击乐纹章",
+      "type": "2",
+      "englishName": "DA_IllBeats19_Emblem",
+      "formula": "DA_Component_Spatula,DA_Component_GiantsBelt",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_illbeats19_emblem.png"
+    },
+    {
+      "name": "离子火花纹章",
+      "type": "2",
+      "englishName": "DA_IonicSpark19_Emblem",
+      "formula": "DA_Component_Spatula,DA_Component_NegatronCloak",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_ionicspark19_emblem.png"
+    },
+    {
+      "name": "爵士乐纹章",
+      "type": "5",
+      "englishName": "DA_Jazz19_Emblem",
+      "formula": "",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_jazz19_emblem.png"
+    },
+    {
+      "name": "主宰纹章",
+      "type": "5",
+      "englishName": "DA_Juggernaut19_Emblem",
+      "formula": "",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_juggernaut19_emblem.png"
+    },
+    {
+      "name": "K/DA纹章",
+      "type": "2",
+      "englishName": "DA_KDA19_Emblem",
+      "formula": "DA_Component_Spatula,DA_Component_NeedlesslyLargeRod",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_kda19_emblem.png"
+    },
+    {
+      "name": "经纪人纹章",
+      "type": "5",
+      "englishName": "DA_Manager19_Emblem",
+      "formula": "",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_manager19_emblem.png"
+    },
+    {
+      "name": "舞者纹章",
+      "type": "2",
+      "englishName": "DA_Mosher19_Emblem",
+      "formula": "DA_Component_FryingPan,DA_Component_NegatronCloak",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_mosher19_emblem.png"
+    },
+    {
+      "name": "海之歌纹章",
+      "type": "2",
+      "englishName": "DA_Oceansong19_Emblem",
+      "formula": "DA_Component_Spatula,DA_Component_TearOfTheGoddess",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_oceansong19_emblem.png"
+    },
+    {
+      "name": "五杀乐队纹章",
+      "type": "2",
+      "englishName": "DA_Pentakill19_Emblem",
+      "formula": "DA_Component_Spatula,DA_Component_BFSword",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_pentakill19_emblem.png"
+    },
+    {
+      "name": "天才纹章",
+      "type": "2",
+      "englishName": "DA_Prodigy19_Emblem",
+      "formula": "DA_Component_FryingPan,DA_Component_TearOfTheGoddess",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_prodigy19_emblem.png"
+    },
+    {
+      "name": "非主流纹章",
+      "type": "2",
+      "englishName": "DA_Renegade19_Emblem",
+      "formula": "DA_Component_FryingPan,DA_Component_SparringGloves",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_renegade19_emblem.png"
+    },
+    {
+      "name": "迅击鼓手纹章",
+      "type": "2",
+      "englishName": "DA_Swiftstriker19_Emblem",
+      "formula": "DA_Component_FryingPan,DA_Component_RecurveBow",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_swiftstriker19_emblem.png"
+    },
+    {
+      "name": "真实伤害纹章",
+      "type": "5",
+      "englishName": "DA_TrueDamage19_Emblem",
+      "formula": "",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_truedamage19_emblem.png"
+    },
+    {
+      "name": "古典乐纹章",
+      "type": "2",
+      "englishName": "DA_Virtuosos19_Emblem",
+      "formula": "DA_Component_Spatula,DA_Component_RecurveBow",
+      "imagePath": "https://game.gtimg.cn/images/lol/act/img/tft/equip/da_virtuosos19_emblem.png"
+    }
+  ]
+}
