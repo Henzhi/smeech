@@ -1,6 +1,8 @@
 # 史密奇九级解锁器
 
-双击 **[index.html](./index.html)**，用浏览器打开即可。无需安装、联网或登录。所有数据、图标和计算都在文件内。工具不读取游戏画面，不连接游戏进程，需在对局中手动摆出推荐阵容。
+**[在线使用解锁器](https://henzhi.github.io/smeech/)** · [星屑导航](https://henzhi.github.io/)
+
+也可以下载 [index.html](./index.html)，双击后离线使用。无需安装或登录。所有数据、图标和计算都在文件内。工具不读取游戏画面，不连接游戏进程，需在对局中手动摆出推荐阵容。
 
 [桌面预览](tests/captures/configured.png) · [手机预览](tests/captures/mobile.png) · [方案对比](tests/captures/compare-mobile.png) · [过渡路线](tests/captures/transition.png)
 
